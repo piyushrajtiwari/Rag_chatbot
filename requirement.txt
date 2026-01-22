@@ -1,0 +1,10 @@
+langchain
+langchain-community 
+langchain-huggingface 
+transformers 
+huggingface-hub 
+python-dotenv 
+chromadb 
+youtube-transcript-api 
+googletrans==3.0.0
+faiss-cpu
